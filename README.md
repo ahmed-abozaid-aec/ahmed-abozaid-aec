@@ -1,72 +1,35 @@
-# Ahmed Abozaid
+# Hi 👋, I'm Ahmed Abozaid 
 
-### BIM / AEC Developer | Revit API & MEP Automation
+### A budding Python developer
 
-Mechanical MEP background · Revit add-ins · Engineering desktop tools · Applied AI
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahmed20abozaid24-sudo" alt="ahmed20abozaid24-sudo" /></a> </p>
 
-## About Me
+- 🔭 I'm currently working on **Developing Revit add-ins for AEC workflows, including Sprinkler Distribution, Levels Creator, Columns Report, Slope Analysis, and BIM Version Control, with support for Revit 2018–2027.**
 
-I'm a Mechanical Engineer focused on BIM/AEC software development and MEP automation. I build Revit add-ins and desktop tools using **C#, .NET, the Revit API, and WPF**.
+- 🌱 I'm currently learning **Strengthening my software design, WPF/MVVM, and Revit API development skills through hands-on projects.**
 
-My engineering experience includes plumbing site work and plumbing and firefighting technical-office workflows, including shop drawings, quantity takeoffs, BOQs, and technical coordination. I bring that background to projects involving model data, geometry, quality checks, and engineering workflows.
+- 👯 I'm looking to collaborate on **Practical Revit API add-ins, BIM automation, model QA/QC, and desktop tools that streamline AEC workflows.**
 
-I completed the **ITI BIM Automation Development track** and **KAITECH BIM Application Development program**. My development workflow includes AI-assisted implementation, review of key code sections, and project documentation.
+- 🤝 I'm looking for help with **Peer feedback on maintainable C#/.NET architecture, WPF/MVVM patterns, and robust Revit API workflows.**
 
-Based in **6th of October City, Giza, Egypt**.
+- 💬 Ask me about **C#/.NET Revit API add-ins, WPF/MVVM desktop applications, BIM automation and model reporting, and Plumbing/Firefighting technical-office workflows.**
 
-## Featured Projects
+- 📫 How to reach me **ahmed20abozaid24@gmail.com**
 
-### Sprinkler Distribution / AutoDistribution
+- ⚡ Fun fact **My engineering project work has ranged from CNC machine design and robotics to aluminum-wheel design and manufacturing.**
 
-A Revit add-in for automated sprinkler distribution, combining a WPF/MVVM interface with a separate geometric distribution core. The project includes ceiling-context handling, distribution calculations, and installer/build packaging.
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://github.com/ahmed20abozaid24-sudo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="ahmed20abozaid24-sudo" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/ahmed-abozaid-aec" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahmed-abozaid-aec" height="30" width="40" /></a>
+</p>
 
-**Technologies:** C# · Revit API · WPF · MVVM · Geometry
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/arduino" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=arduino" alt="arduino" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/csharp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cs" alt="csharp" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/dotnet" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=dotnet" alt="dotnet" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mssql" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/php" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=php" alt="php" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/sqlite" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=sqlite" alt="sqlite" width="40" height="40"/> </a></p>
 
-### BIM Version Control / BIMVC
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmed20abozaid24-sudo&show_icons=true&locale=en&layout=compact" alt="ahmed20abozaid24-sudo" /></p>
 
-A Revit-native model-history and recovery graduation project. It supports reviewing element-level changes between model versions, filtering comparison results, visualizing a 3D timeline, and working through guarded backup and restore workflows.
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ahmed20abozaid24-sudo&show_icons=true&locale=en" alt="ahmed20abozaid24-sudo" /></p>
 
-**Technologies:** C# · .NET Framework · Revit API · WPF/MVVM · JSON/JSONL · WebView2 · Three.js
-
-### BIM Auditor Complete
-
-A wall-focused Revit QA/QC tool with report-only and safe-fix modes. It checks missing Mark and Comments values and supports structured data export for reviewing model issues.
-
-**Technologies:** C# · Revit API · Parameter Validation · Reporting
-
-### MEP Openings Auto-Creation
-
-A Revit API project for detecting wall intersections with pipes and ducts and creating openings with clearance. The workflow handles round and rectangular opening envelopes and merging nearby penetrations.
-
-**Technologies:** C# · Revit API · Geometry · Transactions
-
-### Building Inspection Tracker
-
-A WPF/MVVM application for recording building inspections using Structural, MEP, and Safety checklists. Features include result statistics, validation, in-memory inspection history, search, filtering, and TXT export.
-
-**Technologies:** C# · WPF · XAML · MVVM · ObservableCollection · ICommand
-
-## Additional Projects
-
-- **Levels Creator** — Batch creation of Revit levels, floor plans, and sheets, with duplicate checks and viewport placement.
-- **Columns Report** — Extraction and export of Revit column data using a WinForms reporting interface and Excel Interop.
-- **Slope Analysis** — Floor-face slope analysis with range-based visualization and a Reset workflow that preserves unrelated manual paint.
-- **Contact Manager** — A WPF/MVVM application with contact CRUD, validation, and JSON persistence.
-- **[AI Construction Safety Advisor](https://github.com/ahmed20abozaid24-sudo/AI-Construction-Safety-Advisor)** — A Python/Streamlit coursework chatbot using OpenRouter, with model selection, streaming responses, session history, and conversation export.
-
-## Core Technologies
-
-| Area | Technologies |
-| --- | --- |
-| Software Development | C# · .NET · OOP · LINQ · Git/GitHub |
-| BIM Automation | Revit API · Model Data · Geometry · Transactions · Reporting |
-| Desktop Applications | WPF · XAML · MVVM · WinForms |
-| Applied AI | Python · Streamlit · OpenRouter · RAG · LangChain · ChromaDB |
-| Engineering Tools | Revit · AutoCAD · Navisworks |
-
-## Connect
-
-Interested in **BIM/AEC development and MEP automation opportunities**, on-site in Egypt or remotely from Egypt.
-
-[LinkedIn](https://www.linkedin.com/in/ahmed-abozaid-aec/) · [Email](mailto:ahmed20abozaid24@gmail.com) · [GitHub](https://github.com/ahmed20abozaid24-sudo)
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmed20abozaid24-sudo&" alt="ahmed20abozaid24-sudo" /></p>
 
