@@ -1,9 +1,5 @@
 # Hi 👋, I'm Ahmed Abozaid 
 
-### A budding Python developer
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahmed20abozaid24-sudo" alt="ahmed20abozaid24-sudo" /></a> </p>
-
 - 🔭 I'm currently working on **Developing Revit add-ins for AEC workflows, including Sprinkler Distribution, Levels Creator, Columns Report, Slope Analysis, and BIM Version Control, with support for Revit 2018–2027.**
 
 - 🌱 I'm currently learning **Strengthening my software design, WPF/MVVM, and Revit API development skills through hands-on projects.**
