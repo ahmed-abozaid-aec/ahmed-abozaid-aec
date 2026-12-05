@@ -1,160 +1,86 @@
-<div align="center">
+<a href="https://ahmed20abozaid24-sudo.github.io/"><img src="assets/banner.png" alt="Ahmed Abozaid, BIM Developer: Revit API, C#/.NET, WPF/MVVM, MEP automation" width="100%"></a>
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0a3d62,100:0e75b6&height=220&section=header&text=Ahmed%20Abozaid&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BIM%20%2F%20AEC%20Developer%20%7C%20Revit%20API%20%26%20MEP%20Automation&descAlignY=58&descSize=18)
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=800&lines=Developing+Revit+add-ins+for+AEC+workflows;C%23+%C2%B7+.NET+%C2%B7+WPF+%C2%B7+MVVM;BIM+Automation+%C2%B7+Model+QA%2FQC;Mechanical+Engineer+%E2%86%92+BIM+Software+Developer" alt="Typing SVG" />
-</a>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--abozaid--aec-0e75b6?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-abozaid-aec)
-[![GitHub](https://img.shields.io/badge/GitHub-ahmed20abozaid24--sudo-181717?style=flat&logo=github&logoColor=white)](https://github.com/ahmed20abozaid24-sudo)
-[![Email](https://img.shields.io/badge/Email-ahmed20abozaid24%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmed20abozaid24@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=ahmed20abozaid24-sudo&label=Profile+views&color=0e75b6&style=flat)
-
-</div>
-
----
-
-### 🔭 Currently working on
-Developing Revit add-ins for AEC workflows, including **Sprinkler Distribution**, **Levels Creator**, **Columns Report**, **Slope Analysis**, and **BIM Version Control**, with support for **Revit 2018–2027**.
-
-### 🌱 Currently learning
-Strengthening my software design, WPF/MVVM, and Revit API development skills through hands-on projects.
-
-### 👯 Looking to collaborate on
-Practical Revit API add-ins, BIM automation, model QA/QC, and desktop tools that streamline AEC workflows.
-
-### 🤝 Looking for help with
-Peer feedback on maintainable C#/.NET architecture, WPF/MVVM patterns, and robust Revit API workflows.
-
-### 💬 Ask me about
-C#/.NET Revit API add-ins, WPF/MVVM desktop applications, BIM automation and model reporting, and Plumbing/Firefighting technical-office workflows.
-
-### ⚡ Fun fact
-My engineering project work has ranged from CNC machine design and robotics to aluminum-wheel design and manufacturing.
-
----
-
-## 👨‍💻 About Me
-
-I'm a **Mechanical Engineer** focused on **BIM/AEC software development** and **MEP automation**. I build Revit add-ins and desktop tools using **C#, .NET, the Revit API, and WPF**.
-
-My engineering experience includes plumbing site work and plumbing and firefighting technical-office workflows, including shop drawings, quantity takeoffs, BOQs, and technical coordination. I bring that background to projects involving model data, geometry, quality checks, and engineering workflows.
-
-- 🎓 Completed the **ITI BIM Automation Development** track
-- 🎓 Completed the **KAITECH BIM Application Development** program
-- 🤖 My development workflow includes AI-assisted implementation, review of key code sections, and project documentation
-- 📍 Based in **6th of October City, Giza, Egypt**
-
----
-
-## 🚀 Featured Projects
-
-### ☀️ Sprinkler Distribution / AutoDistribution
-A Revit add-in for automated sprinkler distribution, combining a **WPF/MVVM** interface with a separate **geometric distribution core**. The project includes ceiling-context handling, distribution calculations, and installer/build packaging.
-
-**Stack:** `C#` `Revit API` `WPF` `MVVM` `Geometry`
-
-### 🗂️ BIM Version Control / BIMVC
-A Revit-native model-history and recovery graduation project. It supports reviewing element-level changes between model versions, filtering comparison results, visualizing a 3D timeline, and working through guarded backup and restore workflows.
-
-**Stack:** `C#` `.NET Framework` `Revit API` `WPF/MVVM` `JSON/JSONL` `WebView2` `Three.js`
-
-### ✅ BIM Auditor Complete
-A wall-focused Revit QA/QC tool with **report-only** and **safe-fix** modes. It checks missing Mark and Comments values and supports structured data export for reviewing model issues.
-
-**Stack:** `C#` `Revit API` `Parameter Validation` `Reporting`
-
-### 🕳️ MEP Openings Auto-Creation
-A Revit API project for detecting wall intersections with pipes and ducts and creating openings with clearance. The workflow handles round and rectangular opening envelopes and merging nearby penetrations.
-
-**Stack:** `C#` `Revit API` `Geometry` `Transactions`
-
-### 🏗️ Building Inspection Tracker
-A WPF/MVVM application for recording building inspections using **Structural, MEP, and Safety** checklists. Features include result statistics, validation, in-memory inspection history, search, filtering, and TXT export.
-
-**Stack:** `C#` `WPF` `XAML` `MVVM` `ObservableCollection` `ICommand`
-
----
-
-## 🧩 Additional Projects
-
-- **Levels Creator**: Batch creation of Revit levels, floor plans, and sheets, with duplicate checks and viewport placement.
-- **Columns Report**: Extraction and export of Revit column data using a WinForms reporting interface and Excel Interop.
-- **Slope Analysis**: Floor-face slope analysis with range-based visualization and a Reset workflow that preserves unrelated manual paint.
-- **Contact Manager**: A WPF/MVVM application with contact CRUD, validation, and JSON persistence.
-- **[AI Construction Safety Advisor](https://github.com/ahmed20abozaid24-sudo/AI-Construction-Safety-Advisor)**: A Python/Streamlit coursework chatbot using OpenRouter, with model selection, streaming responses, session history, and conversation export.
-
----
-
-## 🛠️ Core Technologies
-
-| Area | Technologies |
-|---|---|
-| **Software Development** | C# · .NET · OOP · LINQ · Git/GitHub |
-| **BIM Automation** | Revit API · Model Data · Geometry · Transactions · Reporting |
-| **Desktop Applications** | WPF · XAML · MVVM · WinForms |
-| **Applied AI** | Python · Streamlit · OpenRouter · RAG · LangChain · ChromaDB |
-| **Engineering Tools** | Revit · AutoCAD · Navisworks |
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,js,html,css,sqlite,mysql,git" alt="Skills" />
+<p>
+  <a href="https://ahmed20abozaid24-sudo.github.io/"><img src="https://img.shields.io/badge/Portfolio-ahmed20abozaid24--sudo.github.io-1f7fdb?style=flat-square" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ahmed-abozaid-aec/"><img src="https://img.shields.io/badge/LinkedIn-ahmed--abozaid--aec-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ahmed20abozaid24@gmail.com"><img src="https://img.shields.io/badge/Email-ahmed20abozaid24%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+I build Revit add-ins and desktop tools with C#/.NET, WPF/MVVM and the Revit API. Before that I spent 18 months on plumbing site execution and plumbing and firefighting technical-office work, so my tools start from real MEP workflows.
 
-## 📊 GitHub Stats
+Completed the ITI BIM Automation Developer program and the KAITECH BIM Application Development diploma in 2026. Based in Giza, Egypt, and open to BIM Developer roles.
 
-<div align="center">
+## Featured: Sprinkler Distribution
 
-<a href="https://github.com/ahmed20abozaid24-sudo">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed20abozaid24-sudo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed20abozaid24-sudo&show_icons=true&theme=default&hide_border=true&count_private=true" />
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=ahmed20abozaid24-sudo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  </picture>
-</a>
+<a href="https://ahmed20abozaid24-sudo.github.io/sprinkler-distribution/"><img src="assets/sprinkler-demo.gif" alt="Sprinkler Distribution running in Revit: 46 sprinklers placed in 8 spaces in one click" width="100%"></a>
 
-<a href="https://github.com/ahmed20abozaid24-sudo">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed20abozaid24-sudo&layout=compact&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed20abozaid24-sudo&layout=compact&theme=default&hide_border=true" />
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed20abozaid24-sudo&layout=compact&theme=tokyonight&hide_border=true" />
-  </picture>
-</a>
+A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the smallest centered grid that meets the area, spacing and wall-distance limits of the selected hazard class.
 
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=ahmed20abozaid24-sudo&theme=tokyonight&hide_border=true" />
+- **46 sprinklers in 8 spaces** in one click, with light, ordinary and extra hazard profiles
+- Flags a space with no ceiling instead of guessing, and never stacks duplicates on a second run
+- Grid core with its own test runner: **16 test groups, 42,922 assertions**, checked against a brute-force search
+- One installer for Revit 2024 to 2027
 
-<img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=ahmed20abozaid24-sudo&theme=flat&no-frame=true&column=7" />
+**[Case study](https://ahmed20abozaid24-sudo.github.io/sprinkler-distribution/)** · **[2-minute demo](https://youtu.be/dlzocJSIecM)** · **[Repository](https://github.com/ahmed20abozaid24-sudo/revit-sprinkler-distribution)**
 
-</div>
+## Revit add-ins
 
----
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ahmed20abozaid24-sudo/revit-sprinkler-distribution"><img src="assets/sprinkler.jpg" alt="Ceiling plan with a centered sprinkler grid in every space"></a>
+      <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-sprinkler-distribution">Sprinkler Distribution</a></b>
+      <br><sub>Smallest centered sprinkler grid for three hazard classes.</sub>
+      <br><sub><code>C#</code> <code>Revit API</code> <code>WPF/MVVM</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ahmed20abozaid24-sudo/revit-bim-version-control"><img src="assets/bimvc.jpg" alt="3D Timeline Viewer comparing two model versions"></a>
+      <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-bim-version-control">BIM Version Control</a></b>
+      <br><sub>What changed between two model versions, with a 3D timeline and a guarded restore. Team of three.</sub>
+      <br><sub><code>C#</code> <code>Revit API</code> <code>WPF/MVVM</code> <code>WebView2</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ahmed20abozaid24-sudo/revit-slope-analysis"><img src="assets/slope.jpg" alt="Floor faces painted green inside the slope range and red outside it"></a>
+      <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-slope-analysis">Slope Analysis</a></b>
+      <br><sub>Paints floor faces green or red against a slope range.</sub>
+      <br><sub><code>C#</code> <code>Revit API</code> <code>WPF</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ahmed20abozaid24-sudo/revit-columns-report"><img src="assets/columns.jpg" alt="Columns Report window over a structural model"></a>
+      <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-columns-report">Columns Report</a></b>
+      <br><sub>Exports every structural column to a formatted Excel workbook.</sub>
+      <br><sub><code>C#</code> <code>Revit API</code> <code>WinForms</code> <code>Open XML</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ahmed20abozaid24-sudo/revit-levels-creator"><img src="assets/levels.jpg" alt="100 created levels with their floor plans in the Project Browser"></a>
+      <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-levels-creator">Levels Creator</a></b>
+      <br><sub>100 levels with floor plans, sheets and viewports in one command.</sub>
+      <br><sub><code>C#</code> <code>Revit API</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/auditor.jpg" alt="BIM Auditor: wall data audit exported to CSV">
+      <br><b>BIM Auditor</b>
+      <br><sub>Finds walls with missing data and writes one CSV row per wall.</sub>
+      <br><sub><code>C#</code> <code>Revit API</code> <code>CSV</code></sub>
+    </td>
+  </tr>
+</table>
 
-## 🟩 Contribution Graph
+The repositories hold documentation, screenshots and demos. Source code is not published.
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmed20abozaid24-sudo/ahmed20abozaid24-sudo/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmed20abozaid24-sudo/ahmed20abozaid24-sudo/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ahmed20abozaid24-sudo/ahmed20abozaid24-sudo/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
+## Tools
 
----
-
-## 📫 Connect With Me
-
-Interested in **BIM/AEC development and MEP automation** opportunities, on-site in Egypt or remotely.
-
-<p align="left">
-  <a href="https://linkedin.com/in/ahmed-abozaid-aec"><img src="https://img.shields.io/badge/LinkedIn-0e75b6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ahmed20abozaid24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/ahmed20abozaid24-sudo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/.NET%20Framework%204.8%20%7C%20.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/Revit%20API-186BFF?style=flat-square&logo=autodesk&logoColor=white" alt="Revit API">
+  <img src="https://img.shields.io/badge/WPF%20%2F%20MVVM-5C2D91?style=flat-square" alt="WPF / MVVM">
+  <img src="https://img.shields.io/badge/Dynamo-3A8DDE?style=flat-square" alt="Dynamo">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-<div align="center">
-
-*"BIM is not only about modeling buildings. It is about engineering intelligent digital systems for the built environment."*
-
-</div>
+Also: SAP2000 OAPI, AutoCAD .NET API, JSON, XML, CSV and Excel export, multi-version Revit builds and installers.
