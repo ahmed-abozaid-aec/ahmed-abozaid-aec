@@ -34,10 +34,10 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>Revit API</code> <code>WPF/MVVM</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/ahmed20abozaid24-sudo/revit-bim-version-control"><img src="assets/bimvc.jpg" alt="3D Timeline Viewer comparing two model versions"></a>
+      <a href="https://github.com/ahmed20abozaid24-sudo/revit-bim-version-control"><img src="assets/bimvc.jpg" alt="3D Timeline Viewer at version V002: added elements in green and moved elements in blue"></a>
       <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-bim-version-control">BIM Version Control</a></b>
-      <br><sub>What changed between two model versions, with a 3D timeline and a guarded restore. Team of three.</sub>
-      <br><sub><code>C#</code> <code>Revit API</code> <code>WPF/MVVM</code> <code>WebView2</code></sub>
+      <br><sub>Stores Revit model versions, compares them in a table and a 3D timeline, and restores safely. Team of three.</sub>
+      <br><sub><code>C#</code> <code>Revit API</code> <code>WPF</code> <code>WebView2</code> <code>Three.js</code></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/ahmed20abozaid24-sudo/revit-slope-analysis"><img src="assets/slope.jpg" alt="Floor faces painted green inside the slope range and red outside it"></a>
