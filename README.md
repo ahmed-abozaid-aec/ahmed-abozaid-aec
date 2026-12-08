@@ -42,8 +42,8 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
     <td width="33%" valign="top">
       <a href="https://github.com/ahmed20abozaid24-sudo/revit-slope-analysis"><img src="assets/slope.jpg" alt="Floor faces painted green inside the slope range and red outside it"></a>
       <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-slope-analysis">Slope Analysis</a></b>
-      <br><sub>Paints floor faces green or red against a slope range.</sub>
-      <br><sub><code>C#</code> <code>Revit API</code> <code>WPF</code></sub>
+      <br><sub>Paints floor faces green or red by slope, and restores them with one click.</sub>
+      <br><sub><code>C#</code> <code>Revit API</code> <code>WPF</code> <code>Extensible Storage</code></sub>
     </td>
   </tr>
   <tr>
