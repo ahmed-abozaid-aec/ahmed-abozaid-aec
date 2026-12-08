@@ -48,9 +48,9 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/ahmed20abozaid24-sudo/revit-columns-report"><img src="assets/columns.jpg" alt="Columns Report window over a structural model"></a>
+      <a href="https://github.com/ahmed20abozaid24-sudo/revit-columns-report"><img src="assets/columns.jpg" alt="Columns Report window and the Excel report with 86 structural columns"></a>
       <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-columns-report">Columns Report</a></b>
-      <br><sub>Exports every structural column to a formatted Excel workbook.</sub>
+      <br><sub>Exports every structural column to a formatted Excel report in one click.</sub>
       <br><sub><code>C#</code> <code>Revit API</code> <code>WinForms</code> <code>Open XML</code></sub>
     </td>
     <td width="33%" valign="top">
