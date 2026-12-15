@@ -60,9 +60,9 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>Revit API</code></sub>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/auditor.jpg" alt="BIM Auditor: wall data audit exported to CSV">
-      <br><b>BIM Auditor</b>
-      <br><sub>Finds walls with missing data and writes one CSV row per wall.</sub>
+      <a href="https://github.com/ahmed20abozaid24-sudo/revit-bim-auditor"><img src="assets/auditor.jpg" alt="A building model in Revit after a BIM Auditor run: the 1154 walls with issues are selected in blue"></a>
+      <br><b><a href="https://github.com/ahmed20abozaid24-sudo/revit-bim-auditor">BIM Auditor</a></b>
+      <br><sub>Checks every wall for missing data, fills the safe gaps and writes one CSV row per wall.</sub>
       <br><sub><code>C#</code> <code>Revit API</code> <code>CSV</code></sub>
     </td>
   </tr>
