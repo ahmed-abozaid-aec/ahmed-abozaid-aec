@@ -29,7 +29,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/bim-version-control/"><img src="assets/bimvc.jpg" alt="3D Timeline Viewer at version V002: added elements in green and moved elements in blue"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/bim-version-control/">BIM Version Control</a></b>
       <br><sub><i>ITI graduation project, team of 3</i></sub>
@@ -37,7 +37,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>Revit API</code> <code>WPF</code> <code>WebView2</code> <code>Three.js</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/bim-version-control/">Case study</a> · <a href="https://youtu.be/Ogbf9FTEbPg">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/revit-bim-version-control">Repo</a></sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/slope-analysis/"><img src="assets/slope.jpg" alt="Floor faces painted green inside the slope range and red outside it"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/slope-analysis/">Slope Analysis</a></b>
       <br><sub><i>KAITECH, individual</i></sub>
@@ -45,7 +45,9 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>Revit API</code> <code>Extensible Storage</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/slope-analysis/">Case study</a> · <a href="https://youtu.be/YrdQH2IyB_4">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/revit-slope-analysis">Repo</a></sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/columns-report/"><img src="assets/columns.jpg" alt="Columns Report window and the Excel report with 86 structural columns"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/columns-report/">Columns Report</a></b>
       <br><sub><i>KAITECH, individual</i></sub>
@@ -53,9 +55,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>Revit API</code> <code>WinForms</code> <code>Open XML</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/columns-report/">Case study</a> · <a href="https://youtu.be/WMfJdvUZ5S4">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/revit-columns-report">Repo</a></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/levels-creator/"><img src="assets/levels.jpg" alt="Levels 99 and 100 at 294 m and 297 m, next to the created floor plans in the Project Browser"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/levels-creator/">Levels Creator</a></b>
       <br><sub><i>KAITECH, individual</i></sub>
@@ -63,7 +63,9 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>Revit API</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/levels-creator/">Case study</a> · <a href="https://youtu.be/4YPIcsDxfbY">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/revit-levels-creator">Repo</a></sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/bim-auditor/"><img src="assets/auditor.jpg" alt="A building model in Revit after a BIM Auditor run: the 1154 walls with issues are selected in blue"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/bim-auditor/">BIM Auditor</a></b>
       <br><sub><i>ITI, individual</i></sub>
@@ -71,7 +73,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>Revit API</code> <code>CSV</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/bim-auditor/">Case study</a> · <a href="https://youtu.be/mRUvMwLQIA8">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/revit-bim-auditor">Repo</a></sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/revit-api-exercises/"><img src="assets/revit-exercises.jpg" alt="Result windows of the Revit API exercises, such as the Project Scorecard"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/revit-api-exercises/">Revit API exercises</a></b>
       <br><sub><i>ITI, individual</i></sub>
@@ -127,7 +129,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/scientific-computing/"><img src="assets/scientific-computing.jpg" alt="Console output of the dense matrix case, ending with Case status: PASS"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/scientific-computing/">QR eigenvalues</a></b>
       <br><sub><i>ITI Scientific Computing</i></sub>
@@ -135,7 +137,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>.NET 8</code> <code>Numerical methods</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/scientific-computing/">Case study</a></sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/wpf-exercises/"><img src="assets/wpf-exercises.jpg" alt="Windows of the WPF exercises: calculator, unit converter, photo gallery and registration form"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/wpf-exercises/">WPF exercises</a></b>
       <br><sub><i>ITI</i></sub>
@@ -143,7 +145,9 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><code>C#</code> <code>WPF</code> <code>XAML</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/wpf-exercises/">Case study</a> · <a href="https://youtu.be/ZcCeFdthwig">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/wpf-fundamentals">Repo</a></sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/csharp-exercises/"><img src="assets/csharp-exercises.jpg" alt="Overview of the C# exercises from the KAITECH and ITI courses"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/csharp-exercises/">C# exercises</a></b>
       <br><sub><i>ITI and KAITECH</i></sub>
@@ -154,7 +158,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
   </tr>
 </table>
 
-**More on the website:** [Sensor Data Pipeline](https://ahmed-abozaid-aec.github.io/sensor-data-pipeline/), [Automation and Reporting](https://ahmed-abozaid-aec.github.io/python-automation-reporting/) and [Sensor Dashboard](https://ahmed-abozaid-aec.github.io/python-sensor-dashboard/) in Python · [Dynamo graphs and a Zero-Touch node](https://ahmed-abozaid-aec.github.io/dynamo-automation/) · [AI Construction Safety Advisor](https://ahmed-abozaid-aec.github.io/safety-advisor/) · [BIM Execution Plan](https://ahmed-abozaid-aec.github.io/niqat-bep/), [EIR template](https://ahmed-abozaid-aec.github.io/niqat-eir/) and [Scan-to-BIM summary](https://ahmed-abozaid-aec.github.io/niqat-scan-to-bim/) · [Plumbing and firefighting work](https://ahmed-abozaid-aec.github.io/plumbing-firefighting-samples/)
+**More on the website:** [Sensor Data Pipeline](https://ahmed-abozaid-aec.github.io/sensor-data-pipeline/), [Automation and Reporting](https://ahmed-abozaid-aec.github.io/python-automation-reporting/) and [Sensor Dashboard](https://ahmed-abozaid-aec.github.io/python-sensor-dashboard/) in Python · [Dynamo graphs and a Zero-Touch node](https://ahmed-abozaid-aec.github.io/dynamo-automation/) · [AI Construction Safety Advisor](https://ahmed-abozaid-aec.github.io/safety-advisor/) · [BIM Execution Plan](https://ahmed-abozaid-aec.github.io/niqat-bep/), [EIR template](https://ahmed-abozaid-aec.github.io/niqat-eir/) and [Scan-to-BIM summary](https://ahmed-abozaid-aec.github.io/niqat-scan-to-bim/) · [Mechanical BIM: Revit MEP models, sheets and families](https://ahmed-abozaid-aec.github.io/mechanical-bim/) and [Plumbing and firefighting work](https://ahmed-abozaid-aec.github.io/plumbing-firefighting-samples/)
 
 The project pages hold documentation, screenshots and demos. Source code is not published.
 
