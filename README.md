@@ -42,7 +42,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><b><a href="https://ahmed-abozaid-aec.github.io/slope-analysis/">Slope Analysis</a></b>
       <br><sub><i>KAITECH, individual</i></sub>
       <br><sub>Paints floor faces green or red by slope, and restores them with one click.</sub>
-      <br><sub><code>C#</code> <code>Revit API</code> <code>WPF</code> <code>Extensible Storage</code></sub>
+      <br><sub><code>C#</code> <code>Revit API</code> <code>Extensible Storage</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/slope-analysis/">Case study</a> · <a href="https://youtu.be/YrdQH2IyB_4">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/revit-slope-analysis">Repo</a></sub>
     </td>
     <td width="33%" valign="top">
