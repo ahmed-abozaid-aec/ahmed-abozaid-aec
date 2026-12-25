@@ -10,7 +10,7 @@
 
 I build Revit add-ins and desktop tools with C#/.NET, WPF/MVVM and the Revit API. Before that I spent 18 months on plumbing site execution and plumbing and firefighting technical-office work, so I know MEP work from both sides.
 
-Completed the ITI BIM Automation Developer program and the KAITECH BIM Application Development diploma in 2026. Based in Giza, Egypt, and open to BIM Developer roles.
+Completed the ITI BIM Automation Development Track and the KAITECH BIM Application Development diploma in 2026. Based in Giza, Egypt, and open to BIM Developer roles.
 
 ## Featured: Sprinkler Distribution
 
