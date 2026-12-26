@@ -8,9 +8,9 @@
   <a href="mailto:ahmed20abozaid24@gmail.com"><img src="https://img.shields.io/badge/Email-ahmed20abozaid24%40gmail.com-0a357f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I build Revit add-ins and desktop tools with C#/.NET, WPF/MVVM and the Revit API. Before that I spent 18 months on plumbing site execution and plumbing and firefighting technical-office work, so I know MEP work from both sides.
+I am a mechanical engineer who builds Revit add-ins and desktop tools with C#/.NET, WPF/MVVM and the Revit API. Before that I spent 18 months on plumbing site execution and plumbing and firefighting technical-office work, so I know MEP work from both sides.
 
-Completed the ITI BIM Automation Development Track and the KAITECH BIM Application Development diploma in 2026. Based in Giza, Egypt, and open to BIM Developer roles.
+Completed the ITI BIM Automation Development Track and the KAITECH BIM Application Development diploma in 2026. B.Sc. in Mechanical Engineering, Helwan University. Based in Giza, Egypt, open to BIM Developer roles in Egypt or remote, and willing to relocate.
 
 ## Featured: Sprinkler Distribution
 
@@ -91,7 +91,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
     <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/building-inspection-tracker/"><img src="assets/inspection.jpg" alt="Building Inspection Tracker, History tab: four inspections with pass rates and the items of the selected one"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/building-inspection-tracker/">Building Inspection Tracker</a></b>
-      <br><sub><i>ITI WPF final project</i></sub>
+      <br><sub><i>ITI WPF final project, individual</i></sub>
       <br><sub>Structural, MEP and Safety checklists with live pass rates, history filters and text reports.</sub>
       <br><sub><code>C#</code> <code>WPF/MVVM</code> <code>.NET 10</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/building-inspection-tracker/">Case study</a> · <a href="https://youtu.be/sOHVyjohOjE">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/wpf-building-inspection-tracker">Repo</a></sub>
@@ -99,7 +99,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
     <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/contact-manager/"><img src="assets/contacts.jpg" alt="Contact Manager form: messages for empty fields, and for a name, an email and a phone that are not valid"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/contact-manager/">Contact Manager</a></b>
-      <br><sub><i>KAITECH</i></sub>
+      <br><sub><i>KAITECH, individual</i></sub>
       <br><sub>Contacts with search, field validation and safe JSON saving; 74 MSTest cases pass.</sub>
       <br><sub><code>C#</code> <code>WPF/MVVM</code> <code>MSTest</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/contact-manager/">Case study</a> · <a href="https://youtu.be/Wd2A4E68C3Q">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/wpf-contact-manager">Repo</a></sub>
@@ -109,7 +109,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
     <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/company-management/"><img src="assets/company.jpg" alt="Console window: adding an employee, with age 17 and the salary abc refused"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/company-management/">Company Management</a></b>
-      <br><sub><i>ITI C# final project</i></sub>
+      <br><sub><i>ITI C# final project, individual</i></sub>
       <br><sub>Departments, employees and projects in SQLite, with input checks and delete rules.</sub>
       <br><sub><code>C#</code> <code>EF Core</code> <code>SQLite</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/company-management/">Case study</a> · <a href="https://youtu.be/V_9lp_D6Sbs">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/csharp-company-management">Repo</a></sub>
@@ -117,7 +117,7 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
     <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/university-management-system/"><img src="assets/university.jpg" alt="Console report: 50 students, 35 passed, 15 failed, success 70%, class C"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/university-management-system/">University Management</a></b>
-      <br><sub><i>KAITECH</i></sub>
+      <br><sub><i>KAITECH, individual</i></sub>
       <br><sub>Colleges, students and grades with a service layer; ranks colleges from A to E.</sub>
       <br><sub><code>C#</code> <code>.NET 8</code> <code>JSON</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/university-management-system/">Case study</a> · <a href="https://youtu.be/pfasdVWcBSA">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/csharp-university-management-system">Repo</a></sub>
@@ -132,15 +132,15 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
     <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/scientific-computing/"><img src="assets/scientific-computing.jpg" alt="Console output of the dense matrix case, ending with Case status: PASS"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/scientific-computing/">QR eigenvalues</a></b>
-      <br><sub><i>ITI Scientific Computing</i></sub>
+      <br><sub><i>ITI Scientific Computing, individual</i></sub>
       <br><sub>Finds eigenvalues and eigenvectors with Householder QR, then checks every answer.</sub>
       <br><sub><code>C#</code> <code>.NET 8</code> <code>Numerical methods</code></sub>
-      <br><sub><a href="https://ahmed-abozaid-aec.github.io/scientific-computing/">Case study</a></sub>
+      <br><sub><a href="https://ahmed-abozaid-aec.github.io/scientific-computing/">Case study</a> · <a href="https://youtu.be/zm4wcAPe220">Demo</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/wpf-exercises/"><img src="assets/wpf-exercises.jpg" alt="Windows of the WPF exercises: calculator, unit converter, photo gallery and registration form"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/wpf-exercises/">WPF exercises</a></b>
-      <br><sub><i>ITI</i></sub>
+      <br><sub><i>ITI, individual</i></sub>
       <br><sub>12 small apps: layouts, a calculator, form checks, routed events, styles and themes.</sub>
       <br><sub><code>C#</code> <code>WPF</code> <code>XAML</code></sub>
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/wpf-exercises/">Case study</a> · <a href="https://youtu.be/ZcCeFdthwig">Demo</a> · <a href="https://github.com/ahmed-abozaid-aec/wpf-fundamentals">Repo</a></sub>
@@ -150,15 +150,23 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
     <td width="50%" valign="top">
       <a href="https://ahmed-abozaid-aec.github.io/csharp-exercises/"><img src="assets/csharp-exercises.jpg" alt="Overview of the C# exercises from the KAITECH and ITI courses"></a>
       <br><b><a href="https://ahmed-abozaid-aec.github.io/csharp-exercises/">C# exercises</a></b>
-      <br><sub><i>ITI and KAITECH</i></sub>
+      <br><sub><i>ITI and KAITECH, individual</i></sub>
       <br><sub>Strings, arrays, files, LINQ, data structures, SQL labs, unit tests and a Revit backup cleaner.</sub>
       <br><sub><code>C#</code> <code>LINQ</code> <code>SQL Server</code> <code>MSTest</code></sub>
-      <br><sub><a href="https://ahmed-abozaid-aec.github.io/csharp-exercises/">Case study</a></sub>
+      <br><sub><a href="https://ahmed-abozaid-aec.github.io/csharp-exercises/">Case study</a> · <a href="https://youtu.be/eemgmE7kV3U">Demo</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ahmed-abozaid-aec.github.io/sensor-data-pipeline/"><img src="assets/sensor-pipeline.jpg" alt="Sensor Data Pipeline: a temperature heatmap by sensor and time, next to four short points about the project"></a>
+      <br><b><a href="https://ahmed-abozaid-aec.github.io/sensor-data-pipeline/">Sensor Data Pipeline</a></b>
+      <br><sub><i>KAITECH graduation project, individual</i></sub>
+      <br><sub>Checks six sample sensor readings, compares the sensors and draws four charts.</sub>
+      <br><sub><code>Python</code> <code>pandas</code> <code>NumPy</code> <code>Matplotlib</code></sub>
+      <br><sub><a href="https://ahmed-abozaid-aec.github.io/sensor-data-pipeline/">Case study</a></sub>
     </td>
   </tr>
 </table>
 
-**More on the website:** [Sensor Data Pipeline](https://ahmed-abozaid-aec.github.io/sensor-data-pipeline/), [Automation and Reporting](https://ahmed-abozaid-aec.github.io/python-automation-reporting/) and [Sensor Dashboard](https://ahmed-abozaid-aec.github.io/python-sensor-dashboard/) in Python · [Dynamo graphs and a Zero-Touch node](https://ahmed-abozaid-aec.github.io/dynamo-automation/) · [AI Construction Safety Advisor](https://ahmed-abozaid-aec.github.io/safety-advisor/) · [BIM Execution Plan](https://ahmed-abozaid-aec.github.io/niqat-bep/), [EIR template](https://ahmed-abozaid-aec.github.io/niqat-eir/) and [Scan-to-BIM summary](https://ahmed-abozaid-aec.github.io/niqat-scan-to-bim/) · [Mechanical BIM: Revit MEP models, sheets and families](https://ahmed-abozaid-aec.github.io/mechanical-bim/) and [Plumbing and firefighting work](https://ahmed-abozaid-aec.github.io/plumbing-firefighting-samples/)
+**More on the website:** [Automation and Reporting](https://ahmed-abozaid-aec.github.io/python-automation-reporting/) and [Sensor Dashboard](https://ahmed-abozaid-aec.github.io/python-sensor-dashboard/) in Python · [Dynamo graphs and a Zero-Touch node](https://ahmed-abozaid-aec.github.io/dynamo-automation/) · [AI Construction Safety Advisor](https://ahmed-abozaid-aec.github.io/safety-advisor/) · [BIM Execution Plan](https://ahmed-abozaid-aec.github.io/niqat-bep/) and [EIR template](https://ahmed-abozaid-aec.github.io/niqat-eir/) · [Mechanical BIM: Revit MEP models, sheets and families](https://ahmed-abozaid-aec.github.io/mechanical-bim/) and [Plumbing and firefighting work](https://ahmed-abozaid-aec.github.io/plumbing-firefighting-samples/)
 
 The project pages hold documentation, screenshots and demos. Source code is not published.
 
