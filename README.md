@@ -164,9 +164,21 @@ A Revit add-in that places sprinklers in rectangular Spaces or Rooms using the s
       <br><sub><a href="https://ahmed-abozaid-aec.github.io/sensor-data-pipeline/">Case study</a></sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ahmed-abozaid-aec.github.io/safety-advisor/"><img src="assets/safety-advisor.jpg" alt="AI Construction Safety Advisor: a scaffold answer with its OSHA paragraphs, and the check that shows the rule under it"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://ahmed-abozaid-aec.github.io/safety-advisor/">AI Construction Safety Advisor</a></b>
+      <br><sub><i>ITI Generative AI course, individual</i></sub>
+      <br><sub>Answers construction-safety questions, names the OSHA paragraph behind each point and shows the rule next to the answer.</sub>
+      <br><sub><code>Python</code> <code>Streamlit</code> <code>Prompt engineering</code></sub>
+      <br><sub><a href="https://ahmed-abozaid-aec.github.io/safety-advisor/">Case study</a> · <a href="https://github.com/ahmed-abozaid-aec/python-safety-advisor">Repo</a></sub>
+    </td>
+  </tr>
 </table>
 
-**More on the website:** [Automation and Reporting](https://ahmed-abozaid-aec.github.io/python-automation-reporting/) and [Sensor Dashboard](https://ahmed-abozaid-aec.github.io/python-sensor-dashboard/) in Python · [Dynamo graphs and a Zero-Touch node](https://ahmed-abozaid-aec.github.io/dynamo-automation/) · [AI Construction Safety Advisor](https://ahmed-abozaid-aec.github.io/safety-advisor/) · [BIM Execution Plan](https://ahmed-abozaid-aec.github.io/niqat-bep/) and [EIR template](https://ahmed-abozaid-aec.github.io/niqat-eir/) · [Mechanical BIM: Revit MEP models, sheets and families](https://ahmed-abozaid-aec.github.io/mechanical-bim/) and [Plumbing and firefighting work](https://ahmed-abozaid-aec.github.io/plumbing-firefighting-samples/)
+**More on the website:** [Automation and Reporting](https://ahmed-abozaid-aec.github.io/python-automation-reporting/) and [Sensor Dashboard](https://ahmed-abozaid-aec.github.io/python-sensor-dashboard/) in Python · [Dynamo graphs and a Zero-Touch node](https://ahmed-abozaid-aec.github.io/dynamo-automation/) · [BIM Execution Plan](https://ahmed-abozaid-aec.github.io/niqat-bep/) and [EIR template](https://ahmed-abozaid-aec.github.io/niqat-eir/) · [Mechanical BIM: Revit MEP models, sheets and families](https://ahmed-abozaid-aec.github.io/mechanical-bim/) and [Plumbing and firefighting work](https://ahmed-abozaid-aec.github.io/plumbing-firefighting-samples/)
 
 The project pages hold documentation, screenshots and demos. Source code is not published.
 
